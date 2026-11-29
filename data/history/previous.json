@@ -21938,7 +21938,7 @@
       "nfl_team": "CIN",
       "player_id": "10226",
       "position": "WR",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 3
     },
     "10229": {
@@ -22887,7 +22887,7 @@
       "years_exp": 1
     },
     "12497": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "WR"
       ],
@@ -24478,7 +24478,7 @@
       "years_exp": 12
     },
     "2449": {
-      "age": 32,
+      "age": 33,
       "fantasy_positions": [
         "WR"
       ],
@@ -25149,7 +25149,7 @@
       "nfl_team": "NE",
       "player_id": "5859",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 7
     },
     "5870": {
@@ -25738,7 +25738,7 @@
       "years_exp": 5
     },
     "7571": {
-      "age": 26,
+      "age": 27,
       "fantasy_positions": [
         "WR"
       ],
@@ -26991,8 +26991,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-11-28T21:21:33Z",
-    "source_fingerprint": "8eb78bea3ea1b8687718a096fcbb9f62215ba5f291acb358537c0b48f15be40c"
+    "last_changed_at": "2026-11-29T02:18:07Z",
+    "source_fingerprint": "1c29f8948c532538cda3fdafed5ccae886cf50d3220b974f8869e00b669399ca"
   },
   "teams": [
     {
@@ -27360,9 +27360,9 @@
         "WAS"
       ],
       "reserve_ids": [
-        "11628",
         "5850",
-        "9508"
+        "9508",
+        "9511"
       ],
       "roster_id": 5,
       "settings": {
