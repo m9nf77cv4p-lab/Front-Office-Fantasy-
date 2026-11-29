@@ -21933,7 +21933,7 @@
       ],
       "first_name": "Andrei",
       "full_name": "Andrei Iosivas",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Iosivas",
       "nfl_team": "CIN",
       "player_id": "10226",
@@ -22683,12 +22683,12 @@
       ],
       "first_name": "Raheim",
       "full_name": "Raheim Sanders",
-      "injury_status": "IR",
+      "injury_status": null,
       "last_name": "Sanders",
       "nfl_team": "CLE",
       "player_id": "12472",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 1
     },
     "12474": {
@@ -23163,7 +23163,7 @@
       ],
       "first_name": "Tetairoa",
       "full_name": "Tetairoa McMillan",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "McMillan",
       "nfl_team": "CAR",
       "player_id": "12526",
@@ -24499,7 +24499,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Waller",
       "nfl_team": "CAR",
       "player_id": "2505",
@@ -25144,7 +25144,7 @@
       ],
       "first_name": "A.J.",
       "full_name": "A.J. Brown",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Brown",
       "nfl_team": "NE",
       "player_id": "5859",
@@ -25834,7 +25834,7 @@
       ],
       "first_name": "Tommy",
       "full_name": "Tommy Tremble",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Tremble",
       "nfl_team": "CAR",
       "player_id": "7694",
@@ -26991,8 +26991,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-11-28T04:54:19Z",
-    "source_fingerprint": "2d220c5434940eb0f0409e52fbb66eb9bb6bc515b7edd75554c9db1acf4f2487"
+    "last_changed_at": "2026-11-28T21:21:33Z",
+    "source_fingerprint": "8eb78bea3ea1b8687718a096fcbb9f62215ba5f291acb358537c0b48f15be40c"
   },
   "teams": [
     {
