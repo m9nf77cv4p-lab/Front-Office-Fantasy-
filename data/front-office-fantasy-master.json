@@ -22372,7 +22372,7 @@
       ],
       "first_name": "Jalen",
       "full_name": "Jalen McMillan",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "McMillan",
       "nfl_team": "TB",
       "player_id": "11618",
@@ -22837,12 +22837,12 @@
       ],
       "first_name": "RJ",
       "full_name": "RJ Harvey",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Harvey",
       "nfl_team": "DEN",
       "player_id": "12489",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 1
     },
     "12490": {
@@ -23363,12 +23363,12 @@
       ],
       "first_name": "Chimere",
       "full_name": "Chimere Dike",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Dike",
       "nfl_team": "TEN",
       "player_id": "12540",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 1
     },
     "12545": {
@@ -24002,7 +24002,7 @@
       "years_exp": 0
     },
     "13346": {
-      "age": 22,
+      "age": 23,
       "fantasy_positions": [
         "WR"
       ],
@@ -24083,12 +24083,12 @@
       ],
       "first_name": "Brenen",
       "full_name": "Brenen Thompson",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Thompson",
       "nfl_team": "LAC",
       "player_id": "13380",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 0
     },
     "13392": {
@@ -24863,7 +24863,7 @@
       ],
       "first_name": "Cooper",
       "full_name": "Cooper Kupp",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Kupp",
       "nfl_team": "SEA",
       "player_id": "4039",
@@ -25928,7 +25928,7 @@
       ],
       "first_name": "Jake",
       "full_name": "Jake Ferguson",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Ferguson",
       "nfl_team": "DAL",
       "player_id": "8110",
@@ -25973,7 +25973,7 @@
       ],
       "first_name": "Romeo",
       "full_name": "Romeo Doubs",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Doubs",
       "nfl_team": "NE",
       "player_id": "8121",
@@ -26288,7 +26288,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Purdy",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Purdy",
       "nfl_team": "SF",
       "player_id": "8183",
@@ -27070,8 +27070,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-05T20:54:05Z",
-    "source_fingerprint": "d237cd066d502aefbc9019e8254032a7568be359c4342592479bfd36f3c540e4"
+    "last_changed_at": "2026-12-06T01:56:42Z",
+    "source_fingerprint": "a96f0e11dd12202d2b3aea2d9d5247f5d37d4e25dca11ba1114ef5c6d7f5dd7f"
   },
   "teams": [
     {
@@ -27833,6 +27833,8 @@
         "LAR"
       ],
       "reserve_ids": [
+        "5859",
+        "5872",
         "5927"
       ],
       "roster_id": 10,
