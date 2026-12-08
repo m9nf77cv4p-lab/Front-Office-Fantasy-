@@ -25540,7 +25540,7 @@
       "full_name": "J.K. Dobbins",
       "injury_status": null,
       "last_name": "Dobbins",
-      "nfl_team": null,
+      "nfl_team": "JAX",
       "player_id": "6806",
       "position": "RB",
       "status": "Active",
@@ -26198,7 +26198,7 @@
       ],
       "first_name": "Kyren",
       "full_name": "Kyren Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "nfl_team": "LAR",
       "player_id": "8150",
@@ -27070,8 +27070,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-07T08:24:54Z",
-    "source_fingerprint": "660269ce27ccab0bc7143b8a42afa79cda087341347c5cead7060b78c8cc46fc"
+    "last_changed_at": "2026-12-07T21:59:44Z",
+    "source_fingerprint": "07ea12b138e7363bb6aaf809d87ec305e0b344c807d7f086dee33ffdb9869972"
   },
   "teams": [
     {
