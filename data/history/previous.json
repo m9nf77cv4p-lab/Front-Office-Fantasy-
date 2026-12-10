@@ -1390,7 +1390,7 @@
       "last_report": 13,
       "last_scored_leg": 13,
       "league_average_match": 0,
-      "leg": 13,
+      "leg": 14,
       "max_keepers": 1,
       "max_subs": 3,
       "num_teams": 12,
@@ -3591,7 +3591,7 @@
           "8144",
           "11834",
           "4017",
-          "650",
+          "0",
           "DET"
         ],
         "starters_points": [
@@ -7292,7 +7292,7 @@
           "13346",
           "11635",
           "8228",
-          "12509",
+          "12494",
           "3451",
           "HOU"
         ],
@@ -7340,7 +7340,6 @@
           "7567",
           "7588",
           "8138",
-          "9220",
           "9486",
           "DEN"
         ],
@@ -7370,7 +7369,6 @@
           "7567": 0.0,
           "7588": 0.0,
           "8138": 0.0,
-          "9220": 0.0,
           "9486": 0.0,
           "DEN": 0.0
         },
@@ -7411,9 +7409,9 @@
         "players": [
           "10222",
           "11576",
+          "11579",
           "11647",
           "11648",
-          "12491",
           "12498",
           "12517",
           "13268",
@@ -7442,9 +7440,9 @@
         "players_points": {
           "10222": 0.0,
           "11576": 0.0,
+          "11579": 0.0,
           "11647": 0.0,
           "11648": 0.0,
-          "12491": 0.0,
           "12498": 0.0,
           "12517": 0.0,
           "13268": 0.0,
@@ -7480,7 +7478,7 @@
           "7569",
           "9484",
           "7525",
-          "11576",
+          "5846",
           "9500",
           "4943",
           "7042",
@@ -7512,6 +7510,7 @@
           "12481",
           "12518",
           "12533",
+          "1264",
           "13288",
           "13296",
           "13421",
@@ -7529,7 +7528,6 @@
           "8210",
           "9228",
           "9508",
-          "9511",
           "9754",
           "WAS"
         ],
@@ -7541,6 +7539,7 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
+          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13421": 0.0,
@@ -7558,7 +7557,6 @@
           "8210": 0.0,
           "9228": 0.0,
           "9508": 0.0,
-          "9511": 0.0,
           "9754": 0.0,
           "WAS": 0.0
         },
@@ -7575,7 +7573,7 @@
           "12518",
           "8150",
           "9228",
-          "11533",
+          "1264",
           "WAS"
         ],
         "starters_points": [
@@ -7615,12 +7613,12 @@
           "13415",
           "13417",
           "13602",
+          "4018",
           "4033",
           "4046",
           "6768",
           "6797",
           "6806",
-          "7528",
           "8205",
           "8259",
           "8408",
@@ -7648,12 +7646,12 @@
           "13415": 0.0,
           "13417": 0.0,
           "13602": 0.0,
+          "4018": 0.0,
           "4033": 0.0,
           "4046": 0.0,
           "6768": 0.0,
           "6797": 0.0,
           "6806": 0.0,
-          "7528": 0.0,
           "8205": 0.0,
           "8259": 0.0,
           "8408": 0.0,
@@ -8424,7 +8422,7 @@
           "13346",
           "11635",
           "8228",
-          "12509",
+          "12494",
           "3451",
           "HOU"
         ],
@@ -8472,7 +8470,6 @@
           "7567",
           "7588",
           "8138",
-          "9220",
           "9486",
           "DEN"
         ],
@@ -8502,7 +8499,6 @@
           "7567": 0.0,
           "7588": 0.0,
           "8138": 0.0,
-          "9220": 0.0,
           "9486": 0.0,
           "DEN": 0.0
         },
@@ -8543,9 +8539,9 @@
         "players": [
           "10222",
           "11576",
+          "11579",
           "11647",
           "11648",
-          "12491",
           "12498",
           "12517",
           "13268",
@@ -8574,9 +8570,9 @@
         "players_points": {
           "10222": 0.0,
           "11576": 0.0,
+          "11579": 0.0,
           "11647": 0.0,
           "11648": 0.0,
-          "12491": 0.0,
           "12498": 0.0,
           "12517": 0.0,
           "13268": 0.0,
@@ -8612,7 +8608,7 @@
           "7569",
           "9484",
           "7525",
-          "11576",
+          "5846",
           "9500",
           "4943",
           "7042",
@@ -8644,6 +8640,7 @@
           "12481",
           "12518",
           "12533",
+          "1264",
           "13288",
           "13296",
           "13421",
@@ -8661,7 +8658,6 @@
           "8210",
           "9228",
           "9508",
-          "9511",
           "9754",
           "WAS"
         ],
@@ -8673,6 +8669,7 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
+          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13421": 0.0,
@@ -8690,7 +8687,6 @@
           "8210": 0.0,
           "9228": 0.0,
           "9508": 0.0,
-          "9511": 0.0,
           "9754": 0.0,
           "WAS": 0.0
         },
@@ -8707,7 +8703,7 @@
           "12518",
           "8150",
           "9228",
-          "11533",
+          "1264",
           "WAS"
         ],
         "starters_points": [
@@ -8747,12 +8743,12 @@
           "13415",
           "13417",
           "13602",
+          "4018",
           "4033",
           "4046",
           "6768",
           "6797",
           "6806",
-          "7528",
           "8205",
           "8259",
           "8408",
@@ -8780,12 +8776,12 @@
           "13415": 0.0,
           "13417": 0.0,
           "13602": 0.0,
+          "4018": 0.0,
           "4033": 0.0,
           "4046": 0.0,
           "6768": 0.0,
           "6797": 0.0,
           "6806": 0.0,
-          "7528": 0.0,
           "8205": 0.0,
           "8259": 0.0,
           "8408": 0.0,
@@ -9556,7 +9552,7 @@
           "13346",
           "11635",
           "8228",
-          "12509",
+          "12494",
           "3451",
           "HOU"
         ],
@@ -9604,7 +9600,6 @@
           "7567",
           "7588",
           "8138",
-          "9220",
           "9486",
           "DEN"
         ],
@@ -9634,7 +9629,6 @@
           "7567": 0.0,
           "7588": 0.0,
           "8138": 0.0,
-          "9220": 0.0,
           "9486": 0.0,
           "DEN": 0.0
         },
@@ -9675,9 +9669,9 @@
         "players": [
           "10222",
           "11576",
+          "11579",
           "11647",
           "11648",
-          "12491",
           "12498",
           "12517",
           "13268",
@@ -9706,9 +9700,9 @@
         "players_points": {
           "10222": 0.0,
           "11576": 0.0,
+          "11579": 0.0,
           "11647": 0.0,
           "11648": 0.0,
-          "12491": 0.0,
           "12498": 0.0,
           "12517": 0.0,
           "13268": 0.0,
@@ -9744,7 +9738,7 @@
           "7569",
           "9484",
           "7525",
-          "11576",
+          "5846",
           "9500",
           "4943",
           "7042",
@@ -9776,6 +9770,7 @@
           "12481",
           "12518",
           "12533",
+          "1264",
           "13288",
           "13296",
           "13421",
@@ -9793,7 +9788,6 @@
           "8210",
           "9228",
           "9508",
-          "9511",
           "9754",
           "WAS"
         ],
@@ -9805,6 +9799,7 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
+          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13421": 0.0,
@@ -9822,7 +9817,6 @@
           "8210": 0.0,
           "9228": 0.0,
           "9508": 0.0,
-          "9511": 0.0,
           "9754": 0.0,
           "WAS": 0.0
         },
@@ -9839,7 +9833,7 @@
           "12518",
           "8150",
           "9228",
-          "11533",
+          "1264",
           "WAS"
         ],
         "starters_points": [
@@ -9879,12 +9873,12 @@
           "13415",
           "13417",
           "13602",
+          "4018",
           "4033",
           "4046",
           "6768",
           "6797",
           "6806",
-          "7528",
           "8205",
           "8259",
           "8408",
@@ -9912,12 +9906,12 @@
           "13415": 0.0,
           "13417": 0.0,
           "13602": 0.0,
+          "4018": 0.0,
           "4033": 0.0,
           "4046": 0.0,
           "6768": 0.0,
           "6797": 0.0,
           "6806": 0.0,
-          "7528": 0.0,
           "8205": 0.0,
           "8259": 0.0,
           "8408": 0.0,
@@ -10688,7 +10682,7 @@
           "13346",
           "11635",
           "8228",
-          "12509",
+          "12494",
           "3451",
           "HOU"
         ],
@@ -10736,7 +10730,6 @@
           "7567",
           "7588",
           "8138",
-          "9220",
           "9486",
           "DEN"
         ],
@@ -10766,7 +10759,6 @@
           "7567": 0.0,
           "7588": 0.0,
           "8138": 0.0,
-          "9220": 0.0,
           "9486": 0.0,
           "DEN": 0.0
         },
@@ -10807,9 +10799,9 @@
         "players": [
           "10222",
           "11576",
+          "11579",
           "11647",
           "11648",
-          "12491",
           "12498",
           "12517",
           "13268",
@@ -10838,9 +10830,9 @@
         "players_points": {
           "10222": 0.0,
           "11576": 0.0,
+          "11579": 0.0,
           "11647": 0.0,
           "11648": 0.0,
-          "12491": 0.0,
           "12498": 0.0,
           "12517": 0.0,
           "13268": 0.0,
@@ -10876,7 +10868,7 @@
           "7569",
           "9484",
           "7525",
-          "11576",
+          "5846",
           "9500",
           "4943",
           "7042",
@@ -10908,6 +10900,7 @@
           "12481",
           "12518",
           "12533",
+          "1264",
           "13288",
           "13296",
           "13421",
@@ -10925,7 +10918,6 @@
           "8210",
           "9228",
           "9508",
-          "9511",
           "9754",
           "WAS"
         ],
@@ -10937,6 +10929,7 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
+          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13421": 0.0,
@@ -10954,7 +10947,6 @@
           "8210": 0.0,
           "9228": 0.0,
           "9508": 0.0,
-          "9511": 0.0,
           "9754": 0.0,
           "WAS": 0.0
         },
@@ -10971,7 +10963,7 @@
           "12518",
           "8150",
           "9228",
-          "11533",
+          "1264",
           "WAS"
         ],
         "starters_points": [
@@ -11011,12 +11003,12 @@
           "13415",
           "13417",
           "13602",
+          "4018",
           "4033",
           "4046",
           "6768",
           "6797",
           "6806",
-          "7528",
           "8205",
           "8259",
           "8408",
@@ -11044,12 +11036,12 @@
           "13415": 0.0,
           "13417": 0.0,
           "13602": 0.0,
+          "4018": 0.0,
           "4033": 0.0,
           "4046": 0.0,
           "6768": 0.0,
           "6797": 0.0,
           "6806": 0.0,
-          "7528": 0.0,
           "8205": 0.0,
           "8259": 0.0,
           "8408": 0.0,
@@ -11820,7 +11812,7 @@
           "13346",
           "11635",
           "8228",
-          "12509",
+          "12494",
           "3451",
           "HOU"
         ],
@@ -11868,7 +11860,6 @@
           "7567",
           "7588",
           "8138",
-          "9220",
           "9486",
           "DEN"
         ],
@@ -11898,7 +11889,6 @@
           "7567": 0.0,
           "7588": 0.0,
           "8138": 0.0,
-          "9220": 0.0,
           "9486": 0.0,
           "DEN": 0.0
         },
@@ -11939,9 +11929,9 @@
         "players": [
           "10222",
           "11576",
+          "11579",
           "11647",
           "11648",
-          "12491",
           "12498",
           "12517",
           "13268",
@@ -11970,9 +11960,9 @@
         "players_points": {
           "10222": 0.0,
           "11576": 0.0,
+          "11579": 0.0,
           "11647": 0.0,
           "11648": 0.0,
-          "12491": 0.0,
           "12498": 0.0,
           "12517": 0.0,
           "13268": 0.0,
@@ -12008,7 +11998,7 @@
           "7569",
           "9484",
           "7525",
-          "11576",
+          "5846",
           "9500",
           "4943",
           "7042",
@@ -12040,6 +12030,7 @@
           "12481",
           "12518",
           "12533",
+          "1264",
           "13288",
           "13296",
           "13421",
@@ -12057,7 +12048,6 @@
           "8210",
           "9228",
           "9508",
-          "9511",
           "9754",
           "WAS"
         ],
@@ -12069,6 +12059,7 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
+          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13421": 0.0,
@@ -12086,7 +12077,6 @@
           "8210": 0.0,
           "9228": 0.0,
           "9508": 0.0,
-          "9511": 0.0,
           "9754": 0.0,
           "WAS": 0.0
         },
@@ -12103,7 +12093,7 @@
           "12518",
           "8150",
           "9228",
-          "11533",
+          "1264",
           "WAS"
         ],
         "starters_points": [
@@ -12143,12 +12133,12 @@
           "13415",
           "13417",
           "13602",
+          "4018",
           "4033",
           "4046",
           "6768",
           "6797",
           "6806",
-          "7528",
           "8205",
           "8259",
           "8408",
@@ -12176,12 +12166,12 @@
           "13415": 0.0,
           "13417": 0.0,
           "13602": 0.0,
+          "4018": 0.0,
           "4033": 0.0,
           "4046": 0.0,
           "6768": 0.0,
           "6797": 0.0,
           "6806": 0.0,
-          "7528": 0.0,
           "8205": 0.0,
           "8259": 0.0,
           "8408": 0.0,
@@ -22087,12 +22077,12 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Penix Jr.",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Penix Jr.",
       "nfl_team": "ATL",
       "player_id": "11559",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 2
     },
     "11560": {
@@ -22177,7 +22167,7 @@
       ],
       "first_name": "Jayden",
       "full_name": "Jayden Daniels",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Daniels",
       "nfl_team": "WAS",
       "player_id": "11566",
@@ -22215,6 +22205,21 @@
       "status": "Active",
       "years_exp": 2
     },
+    "11579": {
+      "age": 23,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "first_name": "Audric",
+      "full_name": "Audric Estime",
+      "injury_status": null,
+      "last_name": "Estime",
+      "nfl_team": "NO",
+      "player_id": "11579",
+      "position": "RB",
+      "status": "Active",
+      "years_exp": 2
+    },
     "11581": {
       "age": 25,
       "fantasy_positions": [
@@ -22222,7 +22227,7 @@
       ],
       "first_name": "MarShawn",
       "full_name": "MarShawn Lloyd",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Lloyd",
       "nfl_team": "GB",
       "player_id": "11581",
@@ -22312,7 +22317,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Bowers",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Bowers",
       "nfl_team": "LV",
       "player_id": "11604",
@@ -22492,7 +22497,7 @@
       ],
       "first_name": "Keon",
       "full_name": "Keon Coleman",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Coleman",
       "nfl_team": "BUF",
       "player_id": "11637",
@@ -22552,7 +22557,7 @@
       ],
       "first_name": "Kimani",
       "full_name": "Kimani Vidal",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "last_name": "Vidal",
       "nfl_team": "LAC",
       "player_id": "11647",
@@ -22732,7 +22737,7 @@
       ],
       "first_name": "Cam",
       "full_name": "Cam Skattebo",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Skattebo",
       "nfl_team": "NYG",
       "player_id": "12481",
@@ -22822,25 +22827,10 @@
       ],
       "first_name": "Bhayshul",
       "full_name": "Bhayshul Tuten",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Tuten",
       "nfl_team": "JAX",
       "player_id": "12490",
-      "position": "RB",
-      "status": "Active",
-      "years_exp": 1
-    },
-    "12491": {
-      "age": 24,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "first_name": "Corey",
-      "full_name": "Corey Kiner",
-      "injury_status": null,
-      "last_name": "Kiner",
-      "nfl_team": "NE",
-      "player_id": "12491",
       "position": "RB",
       "status": "Active",
       "years_exp": 1
@@ -22972,7 +22962,7 @@
       ],
       "first_name": "Matthew",
       "full_name": "Matthew Golden",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Golden",
       "nfl_team": "GB",
       "player_id": "12501",
@@ -23017,7 +23007,7 @@
       ],
       "first_name": "Harold",
       "full_name": "Harold Fannin Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Fannin Jr.",
       "nfl_team": "CLE",
       "player_id": "12506",
@@ -23386,6 +23376,21 @@
       "status": "Active",
       "years_exp": 1
     },
+    "1264": {
+      "age": 37,
+      "fantasy_positions": [
+        "K"
+      ],
+      "first_name": "Justin",
+      "full_name": "Justin Tucker",
+      "injury_status": null,
+      "last_name": "Tucker",
+      "nfl_team": "KC",
+      "player_id": "1264",
+      "position": "K",
+      "status": "Active",
+      "years_exp": 14
+    },
     "12711": {
       "age": 25,
       "fantasy_positions": [
@@ -23438,7 +23443,7 @@
       ],
       "first_name": "Elijah",
       "full_name": "Elijah Sarratt",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Sarratt",
       "nfl_team": "BAL",
       "player_id": "13268",
@@ -23513,7 +23518,7 @@
       ],
       "first_name": "Ty",
       "full_name": "Ty Simpson",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Simpson",
       "nfl_team": "LAR",
       "player_id": "13275",
@@ -23528,7 +23533,7 @@
       ],
       "first_name": "Omar",
       "full_name": "Omar Cooper Jr.",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Cooper Jr.",
       "nfl_team": "NYJ",
       "player_id": "13276",
@@ -23648,7 +23653,7 @@
       ],
       "first_name": "Drew",
       "full_name": "Drew Allar",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Allar",
       "nfl_team": "PIT",
       "player_id": "13289",
@@ -23738,7 +23743,7 @@
       ],
       "first_name": "Adam",
       "full_name": "Adam Randall",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Randall",
       "nfl_team": "BAL",
       "player_id": "13302",
@@ -23783,7 +23788,7 @@
       ],
       "first_name": "Taylen",
       "full_name": "Taylen Green",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Green",
       "nfl_team": "CLE",
       "player_id": "13306",
@@ -23903,7 +23908,7 @@
       ],
       "first_name": "Cole",
       "full_name": "Cole Payton",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Payton",
       "nfl_team": "PHI",
       "player_id": "13335",
@@ -23963,7 +23968,7 @@
       ],
       "first_name": "Denzel",
       "full_name": "Denzel Boston",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Boston",
       "nfl_team": "CLE",
       "player_id": "13346",
@@ -24083,7 +24088,7 @@
       ],
       "first_name": "Justin",
       "full_name": "Justin Joly",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Joly",
       "nfl_team": "MIA",
       "player_id": "13400",
@@ -24143,7 +24148,7 @@
       ],
       "first_name": "Garrett",
       "full_name": "Garrett Nussmeier",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Nussmeier",
       "nfl_team": "KC",
       "player_id": "13404",
@@ -24218,7 +24223,7 @@
       ],
       "first_name": "Haynes",
       "full_name": "Haynes King",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "King",
       "nfl_team": "CAR",
       "player_id": "13415",
@@ -24278,7 +24283,7 @@
       ],
       "first_name": "Eli",
       "full_name": "Eli Heidenreich",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Heidenreich",
       "nfl_team": "PIT",
       "player_id": "13423",
@@ -24293,7 +24298,7 @@
       ],
       "first_name": "Seth",
       "full_name": "Seth McGowan",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "McGowan",
       "nfl_team": "IND",
       "player_id": "13424",
@@ -24338,7 +24343,7 @@
       ],
       "first_name": "Barion",
       "full_name": "Barion Brown",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Brown",
       "nfl_team": "NO",
       "player_id": "13533",
@@ -24368,7 +24373,7 @@
       ],
       "first_name": "Jack",
       "full_name": "Jack Strand",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Strand",
       "nfl_team": "ATL",
       "player_id": "13602",
@@ -24458,7 +24463,7 @@
       ],
       "first_name": "Keenan",
       "full_name": "Keenan Allen",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Allen",
       "nfl_team": "SF",
       "player_id": "1479",
@@ -24749,6 +24754,21 @@
       "player_id": "4017",
       "position": "QB",
       "status": "Inactive",
+      "years_exp": 9
+    },
+    "4018": {
+      "age": 30,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "first_name": "Joe",
+      "full_name": "Joe Mixon",
+      "injury_status": null,
+      "last_name": "Mixon",
+      "nfl_team": "SEA",
+      "player_id": "4018",
+      "position": "RB",
+      "status": "Active",
       "years_exp": 9
     },
     "4033": {
@@ -25088,7 +25108,7 @@
       ],
       "first_name": "Dallas",
       "full_name": "Dallas Goedert",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Goedert",
       "nfl_team": "PHI",
       "player_id": "5022",
@@ -25223,7 +25243,7 @@
       ],
       "first_name": "Deebo",
       "full_name": "Deebo Samuel Sr.",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Samuel Sr.",
       "nfl_team": "SF",
       "player_id": "5872",
@@ -25238,12 +25258,12 @@
       ],
       "first_name": "David",
       "full_name": "David Montgomery",
-      "injury_status": null,
+      "injury_status": "IR",
       "last_name": "Montgomery",
       "nfl_team": "HOU",
       "player_id": "5892",
       "position": "RB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 7
     },
     "5927": {
@@ -25433,7 +25453,7 @@
       ],
       "first_name": "Tee",
       "full_name": "Tee Higgins",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Higgins",
       "nfl_team": "CIN",
       "player_id": "6801",
@@ -25568,7 +25588,7 @@
       ],
       "first_name": "Rico",
       "full_name": "Rico Dowdle",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Dowdle",
       "nfl_team": "PIT",
       "player_id": "7021",
@@ -25663,21 +25683,6 @@
       "nfl_team": "SF",
       "player_id": "7527",
       "position": "QB",
-      "status": "Active",
-      "years_exp": 5
-    },
-    "7528": {
-      "age": 28,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "first_name": "Najee",
-      "full_name": "Najee Harris",
-      "injury_status": null,
-      "last_name": "Harris",
-      "nfl_team": null,
-      "player_id": "7528",
-      "position": "RB",
       "status": "Active",
       "years_exp": 5
     },
@@ -25778,7 +25783,7 @@
       ],
       "first_name": "Rashod",
       "full_name": "Rashod Bateman",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Bateman",
       "nfl_team": "BAL",
       "player_id": "7571",
@@ -25913,7 +25918,7 @@
       ],
       "first_name": "Drake",
       "full_name": "Drake London",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "London",
       "nfl_team": "ATL",
       "player_id": "8112",
@@ -26123,7 +26128,7 @@
       ],
       "first_name": "Jameson",
       "full_name": "Jameson Williams",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Williams",
       "nfl_team": "DET",
       "player_id": "8148",
@@ -26326,21 +26331,6 @@
       "status": "Active",
       "years_exp": 4
     },
-    "9220": {
-      "age": 26,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "first_name": "Evan",
-      "full_name": "Evan Hull",
-      "injury_status": null,
-      "last_name": "Hull",
-      "nfl_team": "ARI",
-      "player_id": "9220",
-      "position": "RB",
-      "status": "Active",
-      "years_exp": 3
-    },
     "9221": {
       "age": 24,
       "fantasy_positions": [
@@ -26453,7 +26443,7 @@
       ],
       "first_name": "Brenton",
       "full_name": "Brenton Strange",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Strange",
       "nfl_team": "JAX",
       "player_id": "9480",
@@ -26513,7 +26503,7 @@
       ],
       "first_name": "Parker",
       "full_name": "Parker Washington",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Washington",
       "nfl_team": "JAX",
       "player_id": "9487",
@@ -26588,7 +26578,7 @@
       ],
       "first_name": "Tank",
       "full_name": "Tank Dell",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Dell",
       "nfl_team": "HOU",
       "player_id": "9502",
@@ -26603,7 +26593,7 @@
       ],
       "first_name": "Kayshon",
       "full_name": "Kayshon Boutte",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Boutte",
       "nfl_team": "HOU",
       "player_id": "9504",
@@ -26637,21 +26627,6 @@
       "last_name": "Robinson",
       "nfl_team": "ATL",
       "player_id": "9509",
-      "position": "RB",
-      "status": "Active",
-      "years_exp": 3
-    },
-    "9511": {
-      "age": 24,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "first_name": "Keaton",
-      "full_name": "Keaton Mitchell",
-      "injury_status": null,
-      "last_name": "Mitchell",
-      "nfl_team": "LAC",
-      "player_id": "9511",
       "position": "RB",
       "status": "Active",
       "years_exp": 3
@@ -26693,7 +26668,7 @@
       ],
       "first_name": "Jordan",
       "full_name": "Jordan Addison",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Addison",
       "nfl_team": "MIN",
       "player_id": "9756",
@@ -26995,8 +26970,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-09T04:17:43Z",
-    "source_fingerprint": "55e6662ade62cad0c7aff4659fb3c761a8960af3ec19f9cf805f2d6bee7b111c"
+    "last_changed_at": "2026-12-09T17:58:29Z",
+    "source_fingerprint": "4799891f71d77e5fe55769030ae160126b89423658318a47bc6426296a69209d"
   },
   "teams": [
     {
@@ -27154,7 +27129,7 @@
         "13346",
         "11635",
         "8228",
-        "12509",
+        "12494",
         "3451",
         "HOU"
       ],
@@ -27198,12 +27173,10 @@
         "7567",
         "7588",
         "8138",
-        "9220",
         "9486",
         "DEN"
       ],
       "reserve_ids": [
-        "5022",
         "7567",
         "9486"
       ],
@@ -27253,9 +27226,9 @@
       "player_ids": [
         "10222",
         "11576",
+        "11579",
         "11647",
         "11648",
-        "12491",
         "12498",
         "12517",
         "13268",
@@ -27311,7 +27284,7 @@
         "7569",
         "9484",
         "7525",
-        "11576",
+        "5846",
         "9500",
         "4943",
         "7042",
@@ -27342,6 +27315,7 @@
         "12481",
         "12518",
         "12533",
+        "1264",
         "13288",
         "13296",
         "13421",
@@ -27359,12 +27333,10 @@
         "8210",
         "9228",
         "9508",
-        "9511",
         "9754",
         "WAS"
       ],
       "reserve_ids": [
-        "12481",
         "9508"
       ],
       "roster_id": 5,
@@ -27393,7 +27365,7 @@
         "12518",
         "8150",
         "9228",
-        "11533",
+        "1264",
         "WAS"
       ],
       "taxi_ids": [
@@ -27430,12 +27402,12 @@
         "13415",
         "13417",
         "13602",
+        "4018",
         "4033",
         "4046",
         "6768",
         "6797",
         "6806",
-        "7528",
         "8205",
         "8259",
         "8408",
@@ -35316,7 +35288,106 @@
         "waiver_budget": []
       }
     ],
-    "14": [],
+    "14": [
+      {
+        "adds": {
+          "11579": 4
+        },
+        "consenter_ids": [
+          4
+        ],
+        "created": 1796824871544,
+        "creator": "729481106830819328",
+        "draft_picks": [],
+        "drops": {
+          "12491": 4
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          4
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796824871544,
+        "transaction_id": "1436391255801069568",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "1264": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "created": 1796821263206,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": {
+          "9511": 5
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          5
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796821263206,
+        "transaction_id": "1436376121338765312",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "4018": 6
+        },
+        "consenter_ids": [
+          6
+        ],
+        "created": 1796808207246,
+        "creator": "980272839611740160",
+        "draft_picks": [],
+        "drops": {
+          "7528": 6
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          6
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796808207246,
+        "transaction_id": "1436321360673533952",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": null,
+        "consenter_ids": [
+          3
+        ],
+        "created": 1796805867540,
+        "creator": "726599421160165377",
+        "draft_picks": [],
+        "drops": {
+          "9220": 3
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          3
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796805867540,
+        "transaction_id": "1436311547231105024",
+        "type": "free_agent",
+        "waiver_budget": []
+      }
+    ],
     "15": [],
     "16": [],
     "17": [],
