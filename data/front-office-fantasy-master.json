@@ -22321,7 +22321,7 @@
       "years_exp": 2
     },
     "11604": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "TE"
       ],
@@ -23086,7 +23086,7 @@
       "years_exp": 1
     },
     "12510": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "QB"
       ],
@@ -26995,8 +26995,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-12T23:23:08Z",
-    "source_fingerprint": "01b2c136d15ff77d8a438ca503f11f129f6d8976a29116f63963971dfba3a71e"
+    "last_changed_at": "2026-12-13T10:04:16Z",
+    "source_fingerprint": "c966164322c25e047f51694b291d00b06de267f8816c1fce9282c33de2e75784"
   },
   "teams": [
     {
