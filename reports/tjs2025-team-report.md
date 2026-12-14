@@ -5,7 +5,7 @@
 - Roster ID: **10**
 - Players: **27**
 - Taxi: **4**
-- Reserve/IR: **3**
+- Reserve/IR: **2**
 
 ## Current roster
 
@@ -28,7 +28,7 @@
 - A.J. Brown — WR — NE — reserve/IR
 - Barion Brown — WR — NO — taxi
 - Darnell Mooney — WR — NYG
-- Deebo Samuel Sr. — WR — SF — reserve/IR
+- Deebo Samuel Sr. — WR — SF
 - Demarcus Robinson — WR — SF
 - Elic Ayomanor — WR — TEN
 - Kalif Raymond — WR — CHI
