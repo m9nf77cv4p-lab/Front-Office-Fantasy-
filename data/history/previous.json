@@ -23913,7 +23913,7 @@
       ],
       "first_name": "Zachariah",
       "full_name": "Zachariah Branch",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Branch",
       "nfl_team": "ATL",
       "player_id": "13320",
@@ -25503,7 +25503,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -26253,7 +26253,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Watson",
       "nfl_team": "GB",
       "player_id": "8167",
@@ -27020,8 +27020,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-17T16:28:33Z",
-    "source_fingerprint": "b06119afe782657514908b6d6bb3e33bd1a1c8ff94bec8d715ebf50ea13691fa"
+    "last_changed_at": "2026-12-17T20:41:00Z",
+    "source_fingerprint": "5f68e1700a8c6ac9c1ce6d8a62da85f863b1307cf18a7deb9f2dad3bb7e6b3b7"
   },
   "teams": [
     {
