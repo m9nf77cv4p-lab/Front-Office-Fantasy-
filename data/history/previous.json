@@ -22412,7 +22412,7 @@
       ],
       "first_name": "Adonai",
       "full_name": "Adonai Mitchell",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Mitchell",
       "nfl_team": "NYJ",
       "player_id": "11625",
@@ -22877,7 +22877,7 @@
       ],
       "first_name": "Bhayshul",
       "full_name": "Bhayshul Tuten",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tuten",
       "nfl_team": "JAX",
       "player_id": "12490",
@@ -24528,7 +24528,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Boswell",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Boswell",
       "nfl_team": "PIT",
       "player_id": "1945",
@@ -25527,7 +25527,7 @@
       "years_exp": 6
     },
     "6806": {
-      "age": 27,
+      "age": 28,
       "fantasy_positions": [
         "RB"
       ],
@@ -26373,7 +26373,7 @@
       ],
       "first_name": "Rashid",
       "full_name": "Rashid Shaheed",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Shaheed",
       "nfl_team": "SEA",
       "player_id": "8676",
@@ -27020,8 +27020,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-16T23:23:27Z",
-    "source_fingerprint": "29edd160f7e8ea7451aa1658093df518dcd164cb6204ab63147472b4182cd394"
+    "last_changed_at": "2026-12-17T03:20:57Z",
+    "source_fingerprint": "6af6b7d807902e75bb123dd686213b75559a7f7f2491a41c002f3c23dd90e2a5"
   },
   "teams": [
     {
