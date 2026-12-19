@@ -9363,9 +9363,9 @@
           "6790",
           "9509",
           "12526",
-          "13281",
-          "7002",
           "8134",
+          "7002",
+          "7543",
           "9480",
           "9756",
           "3163",
@@ -10497,9 +10497,9 @@
           "6790",
           "9509",
           "12526",
-          "13281",
-          "7002",
           "8134",
+          "7002",
+          "7543",
           "9480",
           "9756",
           "3163",
@@ -11631,9 +11631,9 @@
           "6790",
           "9509",
           "12526",
-          "13281",
-          "7002",
           "8134",
+          "7002",
+          "7543",
           "9480",
           "9756",
           "3163",
@@ -12765,9 +12765,9 @@
           "6790",
           "9509",
           "12526",
-          "13281",
-          "7002",
           "8134",
+          "7002",
+          "7543",
           "9480",
           "9756",
           "3163",
@@ -25910,7 +25910,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Stevenson",
       "nfl_team": "NE",
       "player_id": "7611",
@@ -26245,7 +26245,7 @@
       "nfl_team": "ATL",
       "player_id": "8154",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 4
     },
     "8155": {
@@ -26270,12 +26270,12 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": "IR",
+      "injury_status": null,
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
       "position": "QB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 4
     },
     "8167": {
@@ -27022,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-19T17:50:52Z",
-    "source_fingerprint": "4ee98966a0522920c3f7d33cfb3efee2297dbf2328aac36875ac3643013b44c2"
+    "last_changed_at": "2026-12-19T20:36:05Z",
+    "source_fingerprint": "e91396c8c6716eca6a4f26cd961a5dd13f5383efd7028a59df93569034a7cb5f"
   },
   "teams": [
     {
@@ -27708,6 +27708,7 @@
         "SF"
       ],
       "reserve_ids": [
+        "11729",
         "12545"
       ],
       "roster_id": 9,
@@ -27961,9 +27962,9 @@
         "6790",
         "9509",
         "12526",
-        "13281",
-        "7002",
         "8134",
+        "7002",
+        "7543",
         "9480",
         "9756",
         "3163",
