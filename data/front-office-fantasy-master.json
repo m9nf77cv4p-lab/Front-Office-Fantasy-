@@ -23455,7 +23455,7 @@
       "nfl_team": "BAL",
       "player_id": "12711",
       "position": "K",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 1
     },
     "12718": {
@@ -27022,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-18T23:11:21Z",
-    "source_fingerprint": "797968fe3a82b3755e54b166fdb51187a42208dc74f26980397f6d1d4de0a832"
+    "last_changed_at": "2026-12-19T17:50:52Z",
+    "source_fingerprint": "4ee98966a0522920c3f7d33cfb3efee2297dbf2328aac36875ac3643013b44c2"
   },
   "teams": [
     {
