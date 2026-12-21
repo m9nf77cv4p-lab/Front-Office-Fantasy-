@@ -24479,7 +24479,7 @@
       ],
       "first_name": "Drew",
       "full_name": "Drew Stevens",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Stevens",
       "nfl_team": "WAS",
       "player_id": "13968",
@@ -25019,7 +25019,7 @@
       ],
       "first_name": "Mason",
       "full_name": "Mason Rudolph",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Rudolph",
       "nfl_team": "PIT",
       "player_id": "4972",
@@ -27001,8 +27001,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-21T05:54:07Z",
-    "source_fingerprint": "f0840525f1d4a618d5496622cdc9e8c371854f4662c6ec91584d7dabbb70c1cb"
+    "last_changed_at": "2026-12-21T21:49:07Z",
+    "source_fingerprint": "fe724a65107db861064801e545396fde1263d713e69fd64507a15d7257e197e6"
   },
   "teams": [
     {
