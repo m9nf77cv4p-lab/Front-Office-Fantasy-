@@ -25814,7 +25814,7 @@
       ],
       "first_name": "Rashod",
       "full_name": "Rashod Bateman",
-      "injury_status": null,
+      "injury_status": "NA",
       "last_name": "Bateman",
       "nfl_team": "BAL",
       "player_id": "7571",
@@ -27001,8 +27001,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T09:37:37Z",
-    "source_fingerprint": "cb27bb81bf73bc0f2bbb0b3d2ed2710713e2bc8637e1ecdab74168e5f786fa83"
+    "last_changed_at": "2026-12-22T17:11:30Z",
+    "source_fingerprint": "e752b0ccb779692e7b447d4a20dd455a320eae2ab716f28dfa70cea99a1d4799"
   },
   "teams": [
     {
@@ -27212,6 +27212,7 @@
         "DEN"
       ],
       "reserve_ids": [
+        "5022",
         "7567",
         "9486"
       ],
