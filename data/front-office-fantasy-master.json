@@ -10399,7 +10399,7 @@
         "points": 0.0,
         "roster_id": 11,
         "starters": [
-          "4972",
+          "11292",
           "5967",
           "13345",
           "7547",
@@ -10408,7 +10408,7 @@
           "12534",
           "8144",
           "12519",
-          "829",
+          "0",
           "13968",
           "TB"
         ],
@@ -11531,7 +11531,7 @@
         "points": 0.0,
         "roster_id": 11,
         "starters": [
-          "4972",
+          "11292",
           "5967",
           "13345",
           "7547",
@@ -11540,7 +11540,7 @@
           "12534",
           "8144",
           "12519",
-          "829",
+          "0",
           "13968",
           "TB"
         ],
@@ -12663,7 +12663,7 @@
         "points": 0.0,
         "roster_id": 11,
         "starters": [
-          "4972",
+          "11292",
           "5967",
           "13345",
           "7547",
@@ -12672,7 +12672,7 @@
           "12534",
           "8144",
           "12519",
-          "829",
+          "0",
           "13968",
           "TB"
         ],
@@ -25394,7 +25394,7 @@
       ],
       "first_name": "Joe",
       "full_name": "Joe Burrow",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Burrow",
       "nfl_team": "CIN",
       "player_id": "6770",
@@ -25499,7 +25499,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -26264,7 +26264,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Watson",
       "nfl_team": "GB",
       "player_id": "8167",
@@ -27001,8 +27001,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T17:11:30Z",
-    "source_fingerprint": "e752b0ccb779692e7b447d4a20dd455a320eae2ab716f28dfa70cea99a1d4799"
+    "last_changed_at": "2026-12-22T21:55:27Z",
+    "source_fingerprint": "982c4d47073affa39e0c5866daf067bb4092e5c16dfe59114723cfb7f5f26a29"
   },
   "teams": [
     {
@@ -27842,7 +27842,8 @@
         "11559",
         "12508",
         "12529",
-        "4017"
+        "4017",
+        "4972"
       ],
       "roster_id": 11,
       "settings": {
@@ -27861,7 +27862,7 @@
         "wins": 10
       },
       "starter_ids": [
-        "4972",
+        "11292",
         "5967",
         "13345",
         "7547",
@@ -27870,7 +27871,6 @@
         "12534",
         "8144",
         "12519",
-        "829",
         "13968",
         "TB"
       ],
