@@ -23789,7 +23789,7 @@
       ],
       "first_name": "Antonio",
       "full_name": "Antonio Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "nfl_team": "WAS",
       "player_id": "13301",
@@ -24374,7 +24374,7 @@
       ],
       "first_name": "Colbie",
       "full_name": "Colbie Young",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Young",
       "nfl_team": "CIN",
       "player_id": "13477",
@@ -24569,7 +24569,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Diggs",
       "nfl_team": "WAS",
       "player_id": "2449",
@@ -24884,7 +24884,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -24899,7 +24899,7 @@
       ],
       "first_name": "Aaron",
       "full_name": "Aaron Jones Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Jones Sr.",
       "nfl_team": "MIN",
       "player_id": "4199",
@@ -25169,7 +25169,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Hockenson",
       "nfl_team": "MIN",
       "player_id": "5844",
@@ -27001,8 +27001,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-22T21:55:27Z",
-    "source_fingerprint": "982c4d47073affa39e0c5866daf067bb4092e5c16dfe59114723cfb7f5f26a29"
+    "last_changed_at": "2026-12-23T01:51:32Z",
+    "source_fingerprint": "06ed466b513a2b228ac352e3fb09d51d61561d475f5169ac9d9f1c5e4de55ef0"
   },
   "teams": [
     {

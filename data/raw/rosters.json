@@ -62,7 +62,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 7
     },
     "starters": [
@@ -191,12 +191,12 @@
       "11624",
       "12490",
       "12718",
-      "12787",
       "13380",
       "13411",
       "13413",
       "1466",
       "1945",
+      "2020",
       "4147",
       "4199",
       "4983",
@@ -213,7 +213,6 @@
       "DEN"
     ],
     "reserve": [
-      "5022",
       "7567",
       "9486"
     ],
@@ -229,7 +228,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 11,
+      "waiver_position": 12,
       "wins": 9
     },
     "starters": [
@@ -266,7 +265,6 @@
       "10222",
       "11576",
       "11579",
-      "11648",
       "12185",
       "12498",
       "12517",
@@ -294,7 +292,6 @@
     ],
     "reserve": [
       "10222",
-      "12517",
       "8126",
       "9484"
     ],
@@ -310,7 +307,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 7,
       "wins": 7
     },
     "starters": [
@@ -373,6 +370,7 @@
       "8210",
       "9228",
       "9508",
+      "9511",
       "9754"
     ],
     "reserve": [
@@ -391,7 +389,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 11,
       "wins": 7
     },
     "starters": [
@@ -477,7 +475,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 12,
+      "waiver_position": 9,
       "wins": 3
     },
     "starters": [
@@ -653,8 +651,8 @@
       "8130",
       "9753",
       "13274",
-      "13337",
-      "9501",
+      "3155",
+      "8121",
       "11792",
       "BUF"
     ],
@@ -717,7 +715,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 7,
+      "waiver_position": 6,
       "wins": 8
     },
     "starters": [
@@ -836,6 +834,7 @@
       "11583",
       "11834",
       "12508",
+      "12511",
       "12519",
       "12529",
       "12534",
@@ -844,7 +843,6 @@
       "13306",
       "13345",
       "13401",
-      "13968",
       "4017",
       "4972",
       "5012",
@@ -878,7 +876,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 6,
+      "waiver_position": 10,
       "wins": 10
     },
     "starters": [
@@ -891,8 +889,8 @@
       "12534",
       "8144",
       "12519",
+      "12511",
       "0",
-      "13968",
       "TB"
     ],
     "taxi": [
