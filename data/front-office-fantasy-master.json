@@ -10342,6 +10342,7 @@
           "11559",
           "11581",
           "11583",
+          "11653",
           "11834",
           "12508",
           "12511",
@@ -10372,6 +10373,7 @@
           "11559": 0.0,
           "11581": 0.0,
           "11583": 0.0,
+          "11653": 0.0,
           "11834": 0.0,
           "12508": 0.0,
           "12511": 0.0,
@@ -10409,7 +10411,7 @@
           "8144",
           "12519",
           "12511",
-          "0",
+          "11653",
           "TB"
         ],
         "starters_points": [
@@ -11474,6 +11476,7 @@
           "11559",
           "11581",
           "11583",
+          "11653",
           "11834",
           "12508",
           "12511",
@@ -11504,6 +11507,7 @@
           "11559": 0.0,
           "11581": 0.0,
           "11583": 0.0,
+          "11653": 0.0,
           "11834": 0.0,
           "12508": 0.0,
           "12511": 0.0,
@@ -11541,7 +11545,7 @@
           "8144",
           "12519",
           "12511",
-          "0",
+          "11653",
           "TB"
         ],
         "starters_points": [
@@ -12606,6 +12610,7 @@
           "11559",
           "11581",
           "11583",
+          "11653",
           "11834",
           "12508",
           "12511",
@@ -12636,6 +12641,7 @@
           "11559": 0.0,
           "11581": 0.0,
           "11583": 0.0,
+          "11653": 0.0,
           "11834": 0.0,
           "12508": 0.0,
           "12511": 0.0,
@@ -12673,7 +12679,7 @@
           "8144",
           "12519",
           "12511",
-          "0",
+          "11653",
           "TB"
         ],
         "starters_points": [
@@ -22273,7 +22279,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Irving",
       "nfl_team": "TB",
       "player_id": "11584",
@@ -22563,6 +22569,21 @@
       "nfl_team": "CAR",
       "player_id": "11646",
       "position": "WR",
+      "status": "Active",
+      "years_exp": 2
+    },
+    "11653": {
+      "age": 25,
+      "fantasy_positions": [
+        "K"
+      ],
+      "first_name": "Charlie",
+      "full_name": "Charlie Smyth",
+      "injury_status": null,
+      "last_name": "Smyth",
+      "nfl_team": "NO",
+      "player_id": "11653",
+      "position": "K",
       "status": "Active",
       "years_exp": 2
     },
@@ -23143,7 +23164,7 @@
       ],
       "first_name": "Colston",
       "full_name": "Colston Loveland",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Loveland",
       "nfl_team": "CHI",
       "player_id": "12517",
@@ -25739,7 +25760,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -25919,12 +25940,12 @@
       ],
       "first_name": "Jake",
       "full_name": "Jake Ferguson",
-      "injury_status": "Questionable",
+      "injury_status": "IR",
       "last_name": "Ferguson",
       "nfl_team": "DAL",
       "player_id": "8110",
       "position": "TE",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 4
     },
     "8111": {
@@ -27001,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-23T15:20:34Z",
-    "source_fingerprint": "51b0f420269f426423e75e8b1f2f5e0c4171b590398303bf0bbf2cc2e8f27bca"
+    "last_changed_at": "2026-12-23T20:46:07Z",
+    "source_fingerprint": "89929b509c5bf494451893e931cfe46822953f5fd16a391e603fc3b280fe9077"
   },
   "teams": [
     {
@@ -27812,6 +27833,7 @@
         "11559",
         "11581",
         "11583",
+        "11653",
         "11834",
         "12508",
         "12511",
@@ -27870,6 +27892,7 @@
         "8144",
         "12519",
         "12511",
+        "11653",
         "TB"
       ],
       "taxi_ids": [
@@ -36248,6 +36271,29 @@
       }
     ],
     "16": [
+      {
+        "adds": {
+          "11653": 11
+        },
+        "consenter_ids": [
+          11
+        ],
+        "created": 1798040081571,
+        "creator": "737417797600231424",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          11
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798040081571,
+        "transaction_id": "1441488216078188544",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
