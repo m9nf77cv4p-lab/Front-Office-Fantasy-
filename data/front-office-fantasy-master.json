@@ -10434,6 +10434,7 @@
         "matchup_id": 1,
         "players": [
           "11564",
+          "11588",
           "11603",
           "11638",
           "12483",
@@ -10446,7 +10447,6 @@
           "1479",
           "2747",
           "3163",
-          "3271",
           "4037",
           "5045",
           "6790",
@@ -10459,10 +10459,11 @@
           "9480",
           "9509",
           "9756",
-          "KC"
+          "NO"
         ],
         "players_points": {
           "11564": 0.0,
+          "11588": 0.0,
           "11603": 0.0,
           "11638": 0.0,
           "12483": 0.0,
@@ -10475,7 +10476,6 @@
           "1479": 0.0,
           "2747": 0.0,
           "3163": 0.0,
-          "3271": 0.0,
           "4037": 0.0,
           "5045": 0.0,
           "6790": 0.0,
@@ -10488,23 +10488,23 @@
           "9480": 0.0,
           "9509": 0.0,
           "9756": 0.0,
-          "KC": 0.0
+          "NO": 0.0
         },
         "points": 0.0,
         "roster_id": 12,
         "starters": [
-          "12524",
+          "7523",
           "6790",
-          "9509",
+          "7543",
           "12526",
           "8134",
-          "7002",
-          "7543",
-          "3271",
+          "9480",
+          "9509",
+          "1479",
           "9756",
           "3163",
           "2747",
-          "KC"
+          "NO"
         ],
         "starters_points": [
           0.0,
@@ -11568,6 +11568,7 @@
         "matchup_id": null,
         "players": [
           "11564",
+          "11588",
           "11603",
           "11638",
           "12483",
@@ -11580,7 +11581,6 @@
           "1479",
           "2747",
           "3163",
-          "3271",
           "4037",
           "5045",
           "6790",
@@ -11593,10 +11593,11 @@
           "9480",
           "9509",
           "9756",
-          "KC"
+          "NO"
         ],
         "players_points": {
           "11564": 0.0,
+          "11588": 0.0,
           "11603": 0.0,
           "11638": 0.0,
           "12483": 0.0,
@@ -11609,7 +11610,6 @@
           "1479": 0.0,
           "2747": 0.0,
           "3163": 0.0,
-          "3271": 0.0,
           "4037": 0.0,
           "5045": 0.0,
           "6790": 0.0,
@@ -11622,23 +11622,23 @@
           "9480": 0.0,
           "9509": 0.0,
           "9756": 0.0,
-          "KC": 0.0
+          "NO": 0.0
         },
         "points": 0.0,
         "roster_id": 12,
         "starters": [
-          "12524",
+          "7523",
           "6790",
-          "9509",
+          "7543",
           "12526",
           "8134",
-          "7002",
-          "7543",
-          "3271",
+          "9480",
+          "9509",
+          "1479",
           "9756",
           "3163",
           "2747",
-          "KC"
+          "NO"
         ],
         "starters_points": [
           0.0,
@@ -12702,6 +12702,7 @@
         "matchup_id": null,
         "players": [
           "11564",
+          "11588",
           "11603",
           "11638",
           "12483",
@@ -12714,7 +12715,6 @@
           "1479",
           "2747",
           "3163",
-          "3271",
           "4037",
           "5045",
           "6790",
@@ -12727,10 +12727,11 @@
           "9480",
           "9509",
           "9756",
-          "KC"
+          "NO"
         ],
         "players_points": {
           "11564": 0.0,
+          "11588": 0.0,
           "11603": 0.0,
           "11638": 0.0,
           "12483": 0.0,
@@ -12743,7 +12744,6 @@
           "1479": 0.0,
           "2747": 0.0,
           "3163": 0.0,
-          "3271": 0.0,
           "4037": 0.0,
           "5045": 0.0,
           "6790": 0.0,
@@ -12756,23 +12756,23 @@
           "9480": 0.0,
           "9509": 0.0,
           "9756": 0.0,
-          "KC": 0.0
+          "NO": 0.0
         },
         "points": 0.0,
         "roster_id": 12,
         "starters": [
-          "12524",
+          "7523",
           "6790",
-          "9509",
+          "7543",
           "12526",
           "8134",
-          "7002",
-          "7543",
-          "3271",
+          "9480",
+          "9509",
+          "1479",
           "9756",
           "3163",
           "2747",
-          "KC"
+          "NO"
         ],
         "starters_points": [
           0.0,
@@ -21904,7 +21904,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Rodriguez Jr.",
       "nfl_team": "JAX",
       "player_id": "10219",
@@ -22024,7 +22024,7 @@
       ],
       "first_name": "Tommy",
       "full_name": "Tommy DeVito",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "DeVito",
       "nfl_team": "NE",
       "player_id": "11292",
@@ -22084,12 +22084,12 @@
       ],
       "first_name": "Joe",
       "full_name": "Joe Milton",
-      "injury_status": "Doubtful",
+      "injury_status": "IR",
       "last_name": "Milton",
       "nfl_team": "PHI",
       "player_id": "11557",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 2
     },
     "11559": {
@@ -22219,7 +22219,7 @@
       ],
       "first_name": "Will",
       "full_name": "Will Shipley",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Shipley",
       "nfl_team": "PHI",
       "player_id": "11577",
@@ -22302,6 +22302,21 @@
       "status": "Active",
       "years_exp": 2
     },
+    "11588": {
+      "age": 27,
+      "fantasy_positions": [
+        "RB"
+      ],
+      "first_name": "Jawhar",
+      "full_name": "Jawhar Jordan",
+      "injury_status": null,
+      "last_name": "Jordan",
+      "nfl_team": "HOU",
+      "player_id": "11588",
+      "position": "RB",
+      "status": "Active",
+      "years_exp": 2
+    },
     "11589": {
       "age": 24,
       "fantasy_positions": [
@@ -22339,7 +22354,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Bowers",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Bowers",
       "nfl_team": "LV",
       "player_id": "11604",
@@ -22804,7 +22819,7 @@
       ],
       "first_name": "Jack",
       "full_name": "Jack Bech",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Bech",
       "nfl_team": "LV",
       "player_id": "12483",
@@ -22864,7 +22879,7 @@
       ],
       "first_name": "Bhayshul",
       "full_name": "Bhayshul Tuten",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tuten",
       "nfl_team": "JAX",
       "player_id": "12490",
@@ -23300,7 +23315,7 @@
       ],
       "first_name": "Travis",
       "full_name": "Travis Hunter",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Hunter",
       "nfl_team": "JAX",
       "player_id": "12530",
@@ -23480,7 +23495,7 @@
       ],
       "first_name": "Darius",
       "full_name": "Darius Cooper",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Cooper",
       "nfl_team": "PHI",
       "player_id": "13150",
@@ -23630,7 +23645,7 @@
       ],
       "first_name": "Jordyn",
       "full_name": "Jordyn Tyson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tyson",
       "nfl_team": "NO",
       "player_id": "13281",
@@ -23780,7 +23795,7 @@
       ],
       "first_name": "KC",
       "full_name": "KC Concepcion Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Concepcion Jr.",
       "nfl_team": "CLE",
       "player_id": "13298",
@@ -24065,7 +24080,7 @@
       ],
       "first_name": "Eli",
       "full_name": "Eli Stowers",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Stowers",
       "nfl_team": "PHI",
       "player_id": "13349",
@@ -24539,7 +24554,7 @@
       "years_exp": 12
     },
     "2133": {
-      "age": 33,
+      "age": 34,
       "fantasy_positions": [
         "WR"
       ],
@@ -24688,21 +24703,6 @@
       "status": "Active",
       "years_exp": 10
     },
-    "3271": {
-      "age": 33,
-      "fantasy_positions": [
-        "TE"
-      ],
-      "first_name": "Tyler",
-      "full_name": "Tyler Higbee",
-      "injury_status": null,
-      "last_name": "Higbee",
-      "nfl_team": "LAR",
-      "player_id": "3271",
-      "position": "TE",
-      "status": "Active",
-      "years_exp": 10
-    },
     "3286": {
       "age": 32,
       "fantasy_positions": [
@@ -24815,7 +24815,7 @@
       ],
       "first_name": "David",
       "full_name": "David Njoku",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Njoku",
       "nfl_team": "LAC",
       "player_id": "4033",
@@ -24965,12 +24965,12 @@
       ],
       "first_name": "Saquon",
       "full_name": "Saquon Barkley",
-      "injury_status": "Questionable",
+      "injury_status": "IR",
       "last_name": "Barkley",
       "nfl_team": "PHI",
       "player_id": "4866",
       "position": "RB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 8
     },
     "4881": {
@@ -25175,7 +25175,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Hockenson",
       "nfl_team": "MIN",
       "player_id": "5844",
@@ -25880,7 +25880,7 @@
       ],
       "first_name": "Pat",
       "full_name": "Pat Freiermuth",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Freiermuth",
       "nfl_team": "PIT",
       "player_id": "7600",
@@ -25895,7 +25895,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Stevenson",
       "nfl_team": "NE",
       "player_id": "7611",
@@ -26510,7 +26510,7 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Mayer",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Mayer",
       "nfl_team": "LV",
       "player_id": "9482",
@@ -26615,7 +26615,7 @@
       ],
       "first_name": "DeMario",
       "full_name": "DeMario Douglas",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Douglas",
       "nfl_team": "NE",
       "player_id": "9501",
@@ -26893,21 +26893,6 @@
       "status": null,
       "years_exp": null
     },
-    "KC": {
-      "age": null,
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "first_name": "Kansas City",
-      "full_name": null,
-      "injury_status": null,
-      "last_name": "Chiefs",
-      "nfl_team": "KC",
-      "player_id": "KC",
-      "position": "DEF",
-      "status": null,
-      "years_exp": null
-    },
     "LAR": {
       "age": null,
       "fantasy_positions": [
@@ -26934,6 +26919,21 @@
       "last_name": "Vikings",
       "nfl_team": "MIN",
       "player_id": "MIN",
+      "position": "DEF",
+      "status": null,
+      "years_exp": null
+    },
+    "NO": {
+      "age": null,
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "first_name": "New Orleans",
+      "full_name": null,
+      "injury_status": null,
+      "last_name": "Saints",
+      "nfl_team": "NO",
+      "player_id": "NO",
       "position": "DEF",
       "status": null,
       "years_exp": null
@@ -27022,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-23T20:46:07Z",
-    "source_fingerprint": "89929b509c5bf494451893e931cfe46822953f5fd16a391e603fc3b280fe9077"
+    "last_changed_at": "2026-12-24T00:54:20Z",
+    "source_fingerprint": "edd773466945dd20072c3bfa59195f4b27b795ffa68171a5eae57ff8938536c2"
   },
   "teams": [
     {
@@ -27910,6 +27910,7 @@
       "owner_user_id": "1222331013934354432",
       "player_ids": [
         "11564",
+        "11588",
         "11603",
         "11638",
         "12483",
@@ -27922,7 +27923,6 @@
         "1479",
         "2747",
         "3163",
-        "3271",
         "4037",
         "5045",
         "6790",
@@ -27935,7 +27935,7 @@
         "9480",
         "9509",
         "9756",
-        "KC"
+        "NO"
       ],
       "reserve_ids": [
         "11564",
@@ -27957,18 +27957,18 @@
         "wins": 8
       },
       "starter_ids": [
-        "12524",
+        "7523",
         "6790",
-        "9509",
+        "7543",
         "12526",
         "8134",
-        "7002",
-        "7543",
-        "3271",
+        "9480",
+        "9509",
+        "1479",
         "9756",
         "3163",
         "2747",
-        "KC"
+        "NO"
       ],
       "taxi_ids": [
         "12483",
@@ -36271,6 +36271,56 @@
       }
     ],
     "16": [
+      {
+        "adds": {
+          "NO": 12
+        },
+        "consenter_ids": [
+          12
+        ],
+        "created": 1798063828148,
+        "creator": "1222331013934354432",
+        "draft_picks": [],
+        "drops": {
+          "KC": 12
+        },
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          12
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798063828148,
+        "transaction_id": "1441587816445284352",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "11588": 12
+        },
+        "consenter_ids": [
+          12
+        ],
+        "created": 1798063779801,
+        "creator": "1222331013934354432",
+        "draft_picks": [],
+        "drops": {
+          "3271": 12
+        },
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          12
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798063779801,
+        "transaction_id": "1441587613663256576",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "11653": 11
