@@ -10059,6 +10059,7 @@
         "custom_points": null,
         "matchup_id": 5,
         "players": [
+          "10218",
           "10232",
           "11566",
           "11610",
@@ -10090,6 +10091,7 @@
           "PIT"
         ],
         "players_points": {
+          "10218": 0.0,
           "10232": 0.0,
           "11566": 0.0,
           "11610": 0.0,
@@ -10129,7 +10131,7 @@
           "8146",
           "13394",
           "8130",
-          "9753",
+          "13274",
           "12469",
           "3155",
           "8121",
@@ -10213,7 +10215,7 @@
         "starters": [
           "1166",
           "6813",
-          "4866",
+          "12512",
           "7564",
           "8167",
           "12506",
@@ -11191,6 +11193,7 @@
         "custom_points": null,
         "matchup_id": null,
         "players": [
+          "10218",
           "10232",
           "11566",
           "11610",
@@ -11222,6 +11225,7 @@
           "PIT"
         ],
         "players_points": {
+          "10218": 0.0,
           "10232": 0.0,
           "11566": 0.0,
           "11610": 0.0,
@@ -11261,7 +11265,7 @@
           "8146",
           "13394",
           "8130",
-          "9753",
+          "13274",
           "12469",
           "3155",
           "8121",
@@ -11345,7 +11349,7 @@
         "starters": [
           "1166",
           "6813",
-          "4866",
+          "12512",
           "7564",
           "8167",
           "12506",
@@ -12323,6 +12327,7 @@
         "custom_points": null,
         "matchup_id": null,
         "players": [
+          "10218",
           "10232",
           "11566",
           "11610",
@@ -12354,6 +12359,7 @@
           "PIT"
         ],
         "players_points": {
+          "10218": 0.0,
           "10232": 0.0,
           "11566": 0.0,
           "11610": 0.0,
@@ -12393,7 +12399,7 @@
           "8146",
           "13394",
           "8130",
-          "9753",
+          "13274",
           "12469",
           "3155",
           "8121",
@@ -12477,7 +12483,7 @@
         "starters": [
           "1166",
           "6813",
-          "4866",
+          "12512",
           "7564",
           "8167",
           "12506",
@@ -21891,6 +21897,21 @@
       "status": "Active",
       "years_exp": 3
     },
+    "10218": {
+      "age": 26,
+      "fantasy_positions": [
+        "WR"
+      ],
+      "first_name": "Xavier",
+      "full_name": "Xavier Hutchinson",
+      "injury_status": null,
+      "last_name": "Hutchinson",
+      "nfl_team": "HOU",
+      "player_id": "10218",
+      "position": "WR",
+      "status": "Active",
+      "years_exp": 3
+    },
     "10219": {
       "age": 27,
       "fantasy_positions": [
@@ -21898,7 +21919,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Rodriguez Jr.",
       "nfl_team": "JAX",
       "player_id": "10219",
@@ -22348,7 +22369,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Bowers",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Bowers",
       "nfl_team": "LV",
       "player_id": "11604",
@@ -22573,7 +22594,7 @@
       ],
       "first_name": "Jalen",
       "full_name": "Jalen Coker",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Coker",
       "nfl_team": "CAR",
       "player_id": "11646",
@@ -23684,12 +23705,12 @@
       ],
       "first_name": "Jeremiyah",
       "full_name": "Jeremiyah Love",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Love",
       "nfl_team": "ARI",
       "player_id": "13287",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "years_exp": 0
     },
     "13288": {
@@ -23804,7 +23825,7 @@
       ],
       "first_name": "Antonio",
       "full_name": "Antonio Williams",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Williams",
       "nfl_team": "WAS",
       "player_id": "13301",
@@ -24524,7 +24545,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Boswell",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Boswell",
       "nfl_team": "PIT",
       "player_id": "1945",
@@ -24584,7 +24605,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Diggs",
       "nfl_team": "WAS",
       "player_id": "2449",
@@ -24809,7 +24830,7 @@
       ],
       "first_name": "David",
       "full_name": "David Njoku",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Njoku",
       "nfl_team": "LAC",
       "player_id": "4033",
@@ -24884,7 +24905,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -24899,7 +24920,7 @@
       ],
       "first_name": "Aaron",
       "full_name": "Aaron Jones Sr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Jones Sr.",
       "nfl_team": "MIN",
       "player_id": "4199",
@@ -25394,7 +25415,7 @@
       ],
       "first_name": "Joe",
       "full_name": "Joe Burrow",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Burrow",
       "nfl_team": "CIN",
       "player_id": "6770",
@@ -26594,7 +26615,7 @@
       ],
       "first_name": "DeMario",
       "full_name": "DeMario Douglas",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Douglas",
       "nfl_team": "NE",
       "player_id": "9501",
@@ -26609,7 +26630,7 @@
       ],
       "first_name": "Tank",
       "full_name": "Tank Dell",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Dell",
       "nfl_team": "HOU",
       "player_id": "9502",
@@ -26699,7 +26720,7 @@
       ],
       "first_name": "Zach",
       "full_name": "Zach Charbonnet",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Charbonnet",
       "nfl_team": "SEA",
       "player_id": "9753",
@@ -27001,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-24T20:06:37Z",
-    "source_fingerprint": "6ec2ef61ceb3e3565fce48621ad1567690a5d90b436c4099df657eb217efb1e5"
+    "last_changed_at": "2026-12-25T00:05:14Z",
+    "source_fingerprint": "3fd34946551bc52298a3aba6ca1fa71331f63947286590d4ef72fb3dccca53b6"
   },
   "teams": [
     {
@@ -27575,6 +27596,7 @@
       },
       "owner_user_id": "473364581066993664",
       "player_ids": [
+        "10218",
         "10232",
         "11566",
         "11610",
@@ -27609,7 +27631,8 @@
         "10232",
         "11610",
         "12484",
-        "4881"
+        "4881",
+        "9753"
       ],
       "roster_id": 8,
       "settings": {
@@ -27633,7 +27656,7 @@
         "8146",
         "13394",
         "8130",
-        "9753",
+        "13274",
         "12469",
         "3155",
         "8121",
@@ -27682,8 +27705,8 @@
         "SF"
       ],
       "reserve_ids": [
-        "11729",
-        "12545"
+        "12545",
+        "4866"
       ],
       "roster_id": 9,
       "settings": {
@@ -27703,7 +27726,7 @@
       "starter_ids": [
         "1166",
         "6813",
-        "4866",
+        "12512",
         "7564",
         "8167",
         "12506",
@@ -36248,6 +36271,29 @@
       }
     ],
     "16": [
+      {
+        "adds": {
+          "10218": 8
+        },
+        "consenter_ids": [
+          8
+        ],
+        "created": 1798146797998,
+        "creator": "473364581066993664",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          8
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798146797998,
+        "transaction_id": "1441935817219010560",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
