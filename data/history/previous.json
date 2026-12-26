@@ -24545,7 +24545,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Boswell",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Boswell",
       "nfl_team": "PIT",
       "player_id": "1945",
@@ -25880,7 +25880,7 @@
       ],
       "first_name": "Pat",
       "full_name": "Pat Freiermuth",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Freiermuth",
       "nfl_team": "PIT",
       "player_id": "7600",
@@ -27022,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-26T09:42:57Z",
-    "source_fingerprint": "5cb97ea15826a4a33c3395474c3d3c44a9fc35fbb33dfc46f5123f51e7401dd8"
+    "last_changed_at": "2026-12-26T19:46:23Z",
+    "source_fingerprint": "6ba3a4642c2a0dbd748df4cfea7e33b08fcd7879c39a4a2669fb7accc61dccbb"
   },
   "teams": [
     {
