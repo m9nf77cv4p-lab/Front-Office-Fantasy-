@@ -22783,7 +22783,7 @@
       "years_exp": 1
     },
     "12474": {
-      "age": 25,
+      "age": 26,
       "fantasy_positions": [
         "RB"
       ],
@@ -23360,7 +23360,7 @@
       ],
       "first_name": "Isaac",
       "full_name": "Isaac TeSlaa",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "TeSlaa",
       "nfl_team": "DET",
       "player_id": "12535",
@@ -24485,7 +24485,7 @@
       ],
       "first_name": "Dominic",
       "full_name": "Dominic Zvada",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Zvada",
       "nfl_team": "NYG",
       "player_id": "13833",
@@ -24875,7 +24875,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -25565,7 +25565,7 @@
       ],
       "first_name": "Colby",
       "full_name": "Colby Parkinson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Parkinson",
       "nfl_team": "LAR",
       "player_id": "6865",
@@ -25730,7 +25730,7 @@
       ],
       "first_name": "Amon-Ra",
       "full_name": "Amon-Ra St. Brown",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "St. Brown",
       "nfl_team": "DET",
       "player_id": "7547",
@@ -26240,12 +26240,12 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 4
     },
     "8167": {
@@ -26300,7 +26300,7 @@
       ],
       "first_name": "Isiah",
       "full_name": "Isiah Pacheco",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Pacheco",
       "nfl_team": "DET",
       "player_id": "8205",
@@ -27022,8 +27022,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-28T06:03:26Z",
-    "source_fingerprint": "3b15aa75f388fb44af1fe1b6a1b84f57cbed8c03acacf4cf20d54de7a6c07276"
+    "last_changed_at": "2026-12-29T00:37:48Z",
+    "source_fingerprint": "5c13bf46d80059c04afb348c0e59638ce6dcbdf9ae67266c42347dd4dc7ef18e"
   },
   "teams": [
     {
