@@ -10910,7 +10910,6 @@
           "12481",
           "12518",
           "12533",
-          "1264",
           "13288",
           "13296",
           "13297",
@@ -10919,6 +10918,7 @@
           "13670",
           "3294",
           "5850",
+          "5854",
           "5892",
           "6783",
           "7526",
@@ -10939,7 +10939,6 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
-          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13297": 0.0,
@@ -10948,6 +10947,7 @@
           "13670": 0.0,
           "3294": 0.0,
           "5850": 0.0,
+          "5854": 0.0,
           "5892": 0.0,
           "6783": 0.0,
           "7526": 0.0,
@@ -12038,7 +12038,6 @@
           "12481",
           "12518",
           "12533",
-          "1264",
           "13288",
           "13296",
           "13297",
@@ -12047,6 +12046,7 @@
           "13670",
           "3294",
           "5850",
+          "5854",
           "5892",
           "6783",
           "7526",
@@ -12067,7 +12067,6 @@
           "12481": 0.0,
           "12518": 0.0,
           "12533": 0.0,
-          "1264": 0.0,
           "13288": 0.0,
           "13296": 0.0,
           "13297": 0.0,
@@ -12076,6 +12075,7 @@
           "13670": 0.0,
           "3294": 0.0,
           "5850": 0.0,
+          "5854": 0.0,
           "5892": 0.0,
           "6783": 0.0,
           "7526": 0.0,
@@ -21907,7 +21907,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Rodriguez Jr.",
       "nfl_team": "JAX",
       "player_id": "10219",
@@ -22222,7 +22222,7 @@
       ],
       "first_name": "Audric",
       "full_name": "Audric Estime",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Estime",
       "nfl_team": "NO",
       "player_id": "11579",
@@ -22927,7 +22927,7 @@
       ],
       "first_name": "Ollie",
       "full_name": "Ollie Gordon II",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Gordon II",
       "nfl_team": "MIA",
       "player_id": "12495",
@@ -23378,12 +23378,12 @@
       ],
       "first_name": "Tyler",
       "full_name": "Tyler Shough",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Shough",
       "nfl_team": "NO",
       "player_id": "12545",
       "position": "QB",
-      "status": "Active",
+      "status": "Inactive",
       "years_exp": 1
     },
     "12634": {
@@ -23400,21 +23400,6 @@
       "position": "WR",
       "status": "Active",
       "years_exp": 1
-    },
-    "1264": {
-      "age": 37,
-      "fantasy_positions": [
-        "K"
-      ],
-      "first_name": "Justin",
-      "full_name": "Justin Tucker",
-      "injury_status": null,
-      "last_name": "Tucker",
-      "nfl_team": "KC",
-      "player_id": "1264",
-      "position": "K",
-      "status": "Active",
-      "years_exp": 14
     },
     "12711": {
       "age": 25,
@@ -24368,7 +24353,7 @@
       ],
       "first_name": "Barion",
       "full_name": "Barion Brown",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "last_name": "Brown",
       "nfl_team": "NO",
       "player_id": "13533",
@@ -24833,7 +24818,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Perine",
       "nfl_team": "CIN",
       "player_id": "4147",
@@ -25171,6 +25156,21 @@
       "status": "Active",
       "years_exp": 7
     },
+    "5854": {
+      "age": 30,
+      "fantasy_positions": [
+        "QB"
+      ],
+      "first_name": "Drew",
+      "full_name": "Drew Lock",
+      "injury_status": "IR",
+      "last_name": "Lock",
+      "nfl_team": "SEA",
+      "player_id": "5854",
+      "position": "QB",
+      "status": "Inactive",
+      "years_exp": 7
+    },
     "5859": {
       "age": 29,
       "fantasy_positions": [
@@ -25448,7 +25448,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -25703,7 +25703,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -25838,7 +25838,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Stevenson",
       "nfl_team": "NE",
       "player_id": "7611",
@@ -25973,7 +25973,7 @@
       ],
       "first_name": "Trey",
       "full_name": "Trey McBride",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "McBride",
       "nfl_team": "ARI",
       "player_id": "8130",
@@ -26258,7 +26258,7 @@
       ],
       "first_name": "Isiah",
       "full_name": "Isiah Pacheco",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pacheco",
       "nfl_team": "DET",
       "player_id": "8205",
@@ -26348,7 +26348,7 @@
       ],
       "first_name": "Jahmyr",
       "full_name": "Jahmyr Gibbs",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Gibbs",
       "nfl_team": "DET",
       "player_id": "9221",
@@ -26648,7 +26648,7 @@
       ],
       "first_name": "Bijan",
       "full_name": "Bijan Robinson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Robinson",
       "nfl_team": "ATL",
       "player_id": "9509",
@@ -26965,8 +26965,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-30T17:15:42Z",
-    "source_fingerprint": "39a00bb482aea0139ecea2f376c7666ac1611462ec65a84f69841759552b3ef7"
+    "last_changed_at": "2026-12-30T22:46:38Z",
+    "source_fingerprint": "b6ff46678f043cdbaf0aeafba28cd66d6029db3e2def13f4674cc228ec13c9d7"
   },
   "teams": [
     {
@@ -27308,7 +27308,6 @@
         "12481",
         "12518",
         "12533",
-        "1264",
         "13288",
         "13296",
         "13297",
@@ -27317,6 +27316,7 @@
         "13670",
         "3294",
         "5850",
+        "5854",
         "5892",
         "6783",
         "7526",
@@ -36614,6 +36614,31 @@
       }
     ],
     "17": [
+      {
+        "adds": {
+          "5854": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "created": 1798667740285,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": {
+          "1264": 5
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          5
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798667740285,
+        "transaction_id": "1444120807532933120",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
