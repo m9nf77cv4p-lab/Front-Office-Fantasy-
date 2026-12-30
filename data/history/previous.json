@@ -22166,7 +22166,7 @@
       ],
       "first_name": "J.J.",
       "full_name": "J.J. McCarthy",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "McCarthy",
       "nfl_team": "NYG",
       "player_id": "11565",
@@ -22406,7 +22406,7 @@
       ],
       "first_name": "Xavier",
       "full_name": "Xavier Worthy",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Worthy",
       "nfl_team": "KC",
       "player_id": "11624",
@@ -24134,7 +24134,7 @@
       "full_name": "Justin Joly",
       "injury_status": null,
       "last_name": "Joly",
-      "nfl_team": "MIA",
+      "nfl_team": null,
       "player_id": "13400",
       "position": "TE",
       "status": "Active",
@@ -26202,7 +26202,7 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Willis",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Willis",
       "nfl_team": "MIA",
       "player_id": "8161",
@@ -26984,8 +26984,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-29T15:56:33Z",
-    "source_fingerprint": "a1e5e5cd25cc252a2eb46381beb0c6f9e9cdf51a23abf1a376b5c80f593019c1"
+    "last_changed_at": "2026-12-29T21:58:31Z",
+    "source_fingerprint": "0b2ee83068d46e464709e17623f69fd1004d32f101c5a61d33cfe224710fff48"
   },
   "teams": [
     {
