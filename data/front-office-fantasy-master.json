@@ -11482,6 +11482,7 @@
           "13306",
           "13345",
           "13401",
+          "2306",
           "4017",
           "4972",
           "5012",
@@ -11492,8 +11493,7 @@
           "8110",
           "8136",
           "8144",
-          "829",
-          "TB"
+          "KC"
         ],
         "players_points": {
           "10236": 0.0,
@@ -11513,6 +11513,7 @@
           "13306": 0.0,
           "13345": 0.0,
           "13401": 0.0,
+          "2306": 0.0,
           "4017": 0.0,
           "4972": 0.0,
           "5012": 0.0,
@@ -11523,8 +11524,7 @@
           "8110": 0.0,
           "8136": 0.0,
           "8144": 0.0,
-          "829": 0.0,
-          "TB": 0.0
+          "KC": 0.0
         },
         "points": 0.0,
         "roster_id": 11,
@@ -11535,12 +11535,12 @@
           "7547",
           "6786",
           "10236",
-          "12534",
+          "13301",
           "8144",
           "12519",
-          "0",
+          "2306",
           "11653",
-          "TB"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -12610,6 +12610,7 @@
           "13306",
           "13345",
           "13401",
+          "2306",
           "4017",
           "4972",
           "5012",
@@ -12620,8 +12621,7 @@
           "8110",
           "8136",
           "8144",
-          "829",
-          "TB"
+          "KC"
         ],
         "players_points": {
           "10236": 0.0,
@@ -12641,6 +12641,7 @@
           "13306": 0.0,
           "13345": 0.0,
           "13401": 0.0,
+          "2306": 0.0,
           "4017": 0.0,
           "4972": 0.0,
           "5012": 0.0,
@@ -12651,8 +12652,7 @@
           "8110": 0.0,
           "8136": 0.0,
           "8144": 0.0,
-          "829": 0.0,
-          "TB": 0.0
+          "KC": 0.0
         },
         "points": 0.0,
         "roster_id": 11,
@@ -12663,12 +12663,12 @@
           "7547",
           "6786",
           "10236",
-          "12534",
+          "13301",
           "8144",
           "12519",
-          "0",
+          "2306",
           "11653",
-          "TB"
+          "KC"
         ],
         "starters_points": [
           0.0,
@@ -24511,6 +24511,21 @@
       "status": "Active",
       "years_exp": 12
     },
+    "2306": {
+      "age": 32,
+      "fantasy_positions": [
+        "QB"
+      ],
+      "first_name": "Jameis",
+      "full_name": "Jameis Winston",
+      "injury_status": null,
+      "last_name": "Winston",
+      "nfl_team": "NYG",
+      "player_id": "2306",
+      "position": "QB",
+      "status": "Active",
+      "years_exp": 11
+    },
     "2449": {
       "age": 33,
       "fantasy_positions": [
@@ -25448,7 +25463,7 @@
       ],
       "first_name": "Brandon",
       "full_name": "Brandon Aiyuk",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Aiyuk",
       "nfl_team": "WAS",
       "player_id": "6803",
@@ -26296,21 +26311,6 @@
       "status": "Active",
       "years_exp": 4
     },
-    "829": {
-      "age": 39,
-      "fantasy_positions": [
-        "QB"
-      ],
-      "first_name": "Andy",
-      "full_name": "Andy Dalton",
-      "injury_status": null,
-      "last_name": "Dalton",
-      "nfl_team": "ATL",
-      "player_id": "829",
-      "position": "QB",
-      "status": "Active",
-      "years_exp": 15
-    },
     "8408": {
       "age": 27,
       "fantasy_positions": [
@@ -26836,6 +26836,21 @@
       "status": null,
       "years_exp": null
     },
+    "KC": {
+      "age": null,
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "first_name": "Kansas City",
+      "full_name": null,
+      "injury_status": null,
+      "last_name": "Chiefs",
+      "nfl_team": "KC",
+      "player_id": "KC",
+      "position": "DEF",
+      "status": null,
+      "years_exp": null
+    },
     "LAR": {
       "age": null,
       "fantasy_positions": [
@@ -26940,21 +26955,6 @@
       "position": "DEF",
       "status": null,
       "years_exp": null
-    },
-    "TB": {
-      "age": null,
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "first_name": "Tampa Bay",
-      "full_name": null,
-      "injury_status": null,
-      "last_name": "Buccaneers",
-      "nfl_team": "TB",
-      "player_id": "TB",
-      "position": "DEF",
-      "status": null,
-      "years_exp": null
     }
   },
   "schema_version": 1,
@@ -26965,8 +26965,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-31T10:37:28Z",
-    "source_fingerprint": "f9d59de6b2f31ed730dd282677978843361e9fba1490894e7b38301790638f93"
+    "last_changed_at": "2026-12-31T18:05:54Z",
+    "source_fingerprint": "c703204dffad9625213a876ab44398fcd49ccf60895ad36565e719904fa8b130"
   },
   "teams": [
     {
@@ -27785,6 +27785,7 @@
         "13306",
         "13345",
         "13401",
+        "2306",
         "4017",
         "4972",
         "5012",
@@ -27795,8 +27796,7 @@
         "8110",
         "8136",
         "8144",
-        "829",
-        "TB"
+        "KC"
       ],
       "reserve_ids": [
         "11559",
@@ -27828,11 +27828,12 @@
         "7547",
         "6786",
         "10236",
-        "12534",
+        "13301",
         "8144",
         "12519",
+        "2306",
         "11653",
-        "TB"
+        "KC"
       ],
       "taxi_ids": [
         "13306",
@@ -36614,6 +36615,56 @@
       }
     ],
     "17": [
+      {
+        "adds": {
+          "KC": 11
+        },
+        "consenter_ids": [
+          11
+        ],
+        "created": 1798736342939,
+        "creator": "737417797600231424",
+        "draft_picks": [],
+        "drops": {
+          "TB": 11
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          11
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798736342939,
+        "transaction_id": "1444408547919015936",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "2306": 11
+        },
+        "consenter_ids": [
+          11
+        ],
+        "created": 1798736324042,
+        "creator": "737417797600231424",
+        "draft_picks": [],
+        "drops": {
+          "829": 11
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          11
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798736324042,
+        "transaction_id": "1444408468659273728",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "LV": 12
