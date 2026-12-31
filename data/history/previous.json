@@ -10879,7 +10879,7 @@
           "12517",
           "7525",
           "3198",
-          "9500",
+          "13276",
           "4943",
           "12185",
           "NYJ"
@@ -11587,7 +11587,7 @@
           "9480",
           "9509",
           "9756",
-          "NO"
+          "LV"
         ],
         "players_points": {
           "11564": 0.0,
@@ -11616,23 +11616,23 @@
           "9480": 0.0,
           "9509": 0.0,
           "9756": 0.0,
-          "NO": 0.0
+          "LV": 0.0
         },
         "points": 0.0,
         "roster_id": 12,
         "starters": [
           "3163",
           "6790",
-          "7543",
+          "9509",
           "12526",
           "8134",
           "9480",
           "1479",
-          "9225",
+          "13281",
           "9756",
           "7523",
           "2747",
-          "NO"
+          "LV"
         ],
         "starters_points": [
           0.0,
@@ -12007,7 +12007,7 @@
           "12517",
           "7525",
           "3198",
-          "9500",
+          "13276",
           "4943",
           "12185",
           "NYJ"
@@ -12715,7 +12715,7 @@
           "9480",
           "9509",
           "9756",
-          "NO"
+          "LV"
         ],
         "players_points": {
           "11564": 0.0,
@@ -12744,23 +12744,23 @@
           "9480": 0.0,
           "9509": 0.0,
           "9756": 0.0,
-          "NO": 0.0
+          "LV": 0.0
         },
         "points": 0.0,
         "roster_id": 12,
         "starters": [
           "3163",
           "6790",
-          "7543",
+          "9509",
           "12526",
           "8134",
           "9480",
           "1479",
-          "9225",
+          "13281",
           "9756",
           "7523",
           "2747",
-          "NO"
+          "LV"
         ],
         "starters_points": [
           0.0,
@@ -22027,7 +22027,7 @@
       ],
       "first_name": "Tommy",
       "full_name": "Tommy DeVito",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "DeVito",
       "nfl_team": "NE",
       "player_id": "11292",
@@ -22642,7 +22642,7 @@
       ],
       "first_name": "Sione",
       "full_name": "Sione Vaki",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Vaki",
       "nfl_team": "DET",
       "player_id": "11729",
@@ -25598,7 +25598,7 @@
       ],
       "first_name": "Darnell",
       "full_name": "Darnell Mooney",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Mooney",
       "nfl_team": "NYG",
       "player_id": "7090",
@@ -25628,7 +25628,7 @@
       ],
       "first_name": "DeVonta",
       "full_name": "DeVonta Smith",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Smith",
       "nfl_team": "PHI",
       "player_id": "7525",
@@ -26851,6 +26851,21 @@
       "status": null,
       "years_exp": null
     },
+    "LV": {
+      "age": null,
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "first_name": "Las Vegas",
+      "full_name": null,
+      "injury_status": null,
+      "last_name": "Raiders",
+      "nfl_team": "LV",
+      "player_id": "LV",
+      "position": "DEF",
+      "status": null,
+      "years_exp": null
+    },
     "MIN": {
       "age": null,
       "fantasy_positions": [
@@ -26862,21 +26877,6 @@
       "last_name": "Vikings",
       "nfl_team": "MIN",
       "player_id": "MIN",
-      "position": "DEF",
-      "status": null,
-      "years_exp": null
-    },
-    "NO": {
-      "age": null,
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "first_name": "New Orleans",
-      "full_name": null,
-      "injury_status": null,
-      "last_name": "Saints",
-      "nfl_team": "NO",
-      "player_id": "NO",
       "position": "DEF",
       "status": null,
       "years_exp": null
@@ -26965,8 +26965,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-30T22:46:38Z",
-    "source_fingerprint": "b6ff46678f043cdbaf0aeafba28cd66d6029db3e2def13f4674cc228ec13c9d7"
+    "last_changed_at": "2026-12-31T03:07:09Z",
+    "source_fingerprint": "964b53d11227172297337d784d08a0751d6e4b338899b2288fce5c1c4d851423"
   },
   "teams": [
     {
@@ -27278,7 +27278,7 @@
         "12517",
         "7525",
         "3198",
-        "9500",
+        "13276",
         "4943",
         "12185",
         "NYJ"
@@ -27874,7 +27874,7 @@
         "9480",
         "9509",
         "9756",
-        "NO"
+        "LV"
       ],
       "reserve_ids": [
         "11564",
@@ -27898,16 +27898,16 @@
       "starter_ids": [
         "3163",
         "6790",
-        "7543",
+        "9509",
         "12526",
         "8134",
         "9480",
         "1479",
-        "9225",
+        "13281",
         "9756",
         "7523",
         "2747",
-        "NO"
+        "LV"
       ],
       "taxi_ids": [
         "12483",
@@ -36614,6 +36614,31 @@
       }
     ],
     "17": [
+      {
+        "adds": {
+          "LV": 12
+        },
+        "consenter_ids": [
+          12
+        ],
+        "created": 1798675015942,
+        "creator": "1222331013934354432",
+        "draft_picks": [],
+        "drops": {
+          "NO": 12
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          12
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798675015942,
+        "transaction_id": "1444151323854401536",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "5854": 5
