@@ -10921,6 +10921,7 @@
           "5854",
           "5892",
           "6783",
+          "7049",
           "7526",
           "7611",
           "7694",
@@ -10950,6 +10951,7 @@
           "5854": 0.0,
           "5892": 0.0,
           "6783": 0.0,
+          "7049": 0.0,
           "7526": 0.0,
           "7611": 0.0,
           "7694": 0.0,
@@ -12049,6 +12051,7 @@
           "5854",
           "5892",
           "6783",
+          "7049",
           "7526",
           "7611",
           "7694",
@@ -12078,6 +12081,7 @@
           "5854": 0.0,
           "5892": 0.0,
           "6783": 0.0,
+          "7049": 0.0,
           "7526": 0.0,
           "7611": 0.0,
           "7694": 0.0,
@@ -22417,7 +22421,7 @@
       ],
       "first_name": "Xavier",
       "full_name": "Xavier Worthy",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Worthy",
       "nfl_team": "KC",
       "player_id": "11624",
@@ -22492,7 +22496,7 @@
       ],
       "first_name": "Brian",
       "full_name": "Brian Thomas Jr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Thomas Jr.",
       "nfl_team": "JAX",
       "player_id": "11631",
@@ -22777,7 +22781,7 @@
       ],
       "first_name": "Woody",
       "full_name": "Woody Marks",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Marks",
       "nfl_team": "HOU",
       "player_id": "12474",
@@ -22927,7 +22931,7 @@
       ],
       "first_name": "Ollie",
       "full_name": "Ollie Gordon II",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Gordon II",
       "nfl_team": "MIA",
       "player_id": "12495",
@@ -23978,7 +23982,7 @@
       ],
       "first_name": "Denzel",
       "full_name": "Denzel Boston",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Boston",
       "nfl_team": "CLE",
       "player_id": "13346",
@@ -24083,7 +24087,7 @@
       ],
       "first_name": "Josh",
       "full_name": "Josh Cameron",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Cameron",
       "nfl_team": "JAX",
       "player_id": "13394",
@@ -24773,7 +24777,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian McCaffrey",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "McCaffrey",
       "nfl_team": "SF",
       "player_id": "4034",
@@ -25163,7 +25167,7 @@
       ],
       "first_name": "Josh",
       "full_name": "Josh Jacobs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Jacobs",
       "nfl_team": "GB",
       "player_id": "5850",
@@ -25606,6 +25610,21 @@
       "status": "Active",
       "years_exp": 6
     },
+    "7049": {
+      "age": 29,
+      "fantasy_positions": [
+        "WR"
+      ],
+      "first_name": "Jauan",
+      "full_name": "Jauan Jennings",
+      "injury_status": null,
+      "last_name": "Jennings",
+      "nfl_team": "WAS",
+      "player_id": "7049",
+      "position": "WR",
+      "status": "Active",
+      "years_exp": 6
+    },
     "7090": {
       "age": 29,
       "fantasy_positions": [
@@ -25613,7 +25632,7 @@
       ],
       "first_name": "Darnell",
       "full_name": "Darnell Mooney",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Mooney",
       "nfl_team": "NYG",
       "player_id": "7090",
@@ -26348,7 +26367,7 @@
       ],
       "first_name": "Jahmyr",
       "full_name": "Jahmyr Gibbs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Gibbs",
       "nfl_team": "DET",
       "player_id": "9221",
@@ -26965,8 +26984,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2026-12-31T18:05:54Z",
-    "source_fingerprint": "c703204dffad9625213a876ab44398fcd49ccf60895ad36565e719904fa8b130"
+    "last_changed_at": "2026-12-31T23:26:46Z",
+    "source_fingerprint": "e10c5870170d9f12c7c38ade7e7a6682b221584013819e9b01fe23162c312d0d"
   },
   "teams": [
     {
@@ -27174,6 +27193,7 @@
         "DEN"
       ],
       "reserve_ids": [
+        "11624",
         "7567",
         "9486"
       ],
@@ -27319,6 +27339,7 @@
         "5854",
         "5892",
         "6783",
+        "7049",
         "7526",
         "7611",
         "7694",
@@ -27330,6 +27351,7 @@
         "9754"
       ],
       "reserve_ids": [
+        "5854",
         "5892",
         "9508"
       ],
@@ -36615,6 +36637,29 @@
       }
     ],
     "17": [
+      {
+        "adds": {
+          "7049": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "created": 1798742618186,
+        "creator": "563234061722038272",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          5
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798742618186,
+        "transaction_id": "1444434868212604928",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "KC": 11
