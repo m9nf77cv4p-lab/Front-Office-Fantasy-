@@ -10702,7 +10702,7 @@
           "7021",
           "5995",
           "3451",
-          "HOU"
+          "JAX"
         ],
         "starters_points": [
           0.0,
@@ -11832,7 +11832,7 @@
           "7021",
           "5995",
           "3451",
-          "HOU"
+          "JAX"
         ],
         "starters_points": [
           0.0,
@@ -23577,7 +23577,7 @@
       ],
       "first_name": "Carnell",
       "full_name": "Carnell Tate",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Tate",
       "nfl_team": "TEN",
       "player_id": "13279",
@@ -23982,7 +23982,7 @@
       ],
       "first_name": "Denzel",
       "full_name": "Denzel Boston",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Boston",
       "nfl_team": "CLE",
       "player_id": "13346",
@@ -25002,7 +25002,7 @@
       ],
       "first_name": "DJ",
       "full_name": "DJ Moore",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Moore",
       "nfl_team": "BUF",
       "player_id": "4983",
@@ -25392,7 +25392,7 @@
       ],
       "first_name": "CeeDee",
       "full_name": "CeeDee Lamb",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Lamb",
       "nfl_team": "DAL",
       "player_id": "6786",
@@ -25737,7 +25737,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pitts Sr.",
       "nfl_team": "ATL",
       "player_id": "7553",
@@ -25947,7 +25947,7 @@
       ],
       "first_name": "Drake",
       "full_name": "Drake London",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "London",
       "nfl_team": "ATL",
       "player_id": "8112",
@@ -26984,8 +26984,8 @@
     "provider": "Sleeper"
   },
   "sync": {
-    "last_changed_at": "2027-01-01T11:54:04Z",
-    "source_fingerprint": "30a3b9d4b8aa605a940636fd931a563c8e71de9ef2b6992bac5db42408c8a877"
+    "last_changed_at": "2027-01-01T19:06:09Z",
+    "source_fingerprint": "8ef84f1e2407b8e15172eae2d78ed2d35f81e95ea7cd00a71e6dfb99e8d6c06d"
   },
   "teams": [
     {
@@ -27149,7 +27149,7 @@
         "7021",
         "5995",
         "3451",
-        "HOU"
+        "JAX"
       ],
       "taxi_ids": [
         "13347",
